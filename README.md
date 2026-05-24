@@ -58,3 +58,25 @@ insurance-risk-analytics/
 ## Author
 
 10 Academy KAIM Week 3 Challenge
+
+## Data Version Control (DVC)
+
+This project uses DVC to version and track datasets.
+
+### Setup DVC Remote
+```bash
+dvc remote add -d localstorage C:\dvc-storage
+```
+
+### Reproduce the Data Pipeline
+```bash
+# Pull the raw dataset
+dvc pull
+
+# To get the cleaned version specifically
+dvc checkout data/insurance_data_cleaned.csv.dvc
+```
+
+### Data Versions
+- `insurance_data.csv` — raw dataset (10,000 rows x 20 columns)
+- `insurance_data_cleaned.csv` — cleaned dataset (10,000 rows x 21 columns)
