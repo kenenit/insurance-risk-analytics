@@ -1,0 +1,5 @@
+outs:
+- md5: 01570c69b7e9b6f77cc43678549e1c0b
+  size: 1342065
+  hash: md5
+  path: insurance_data_cleaned.csv
